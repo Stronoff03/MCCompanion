@@ -296,14 +296,8 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver {
           builder: (_) => PublicProfileScreen(
             username: username,
             inviteToken: invite,
-            onGoToHome: () {
-              nav.pop();
-              _goTo(_pageHome);
-            },
-            onGoToConnector: () {
-              nav.pop();
-              _goTo(_pageConnector);
-            },
+            onGoToHome: () => _goTo(_pageHome),
+            onGoToConnector: () => _goTo(_pageConnector),
           ),
         ),
       );
